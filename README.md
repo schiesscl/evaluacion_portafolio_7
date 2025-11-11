@@ -1,4 +1,5 @@
-# Portafolio Módulo 7: Aplicación de Gestión de Pedidos con Django
+# Evaluación de Portafolio Módulo 7
+## Hans Schiess
 
 Este proyecto es una aplicación web desarrollada con Django que demuestra la integración con bases de datos, el uso del ORM de Django para modelar entidades y sus relaciones, la implementación de operaciones CRUD y el uso de componentes clave del framework.
 
